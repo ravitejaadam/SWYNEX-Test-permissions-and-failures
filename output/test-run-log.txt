@@ -1,0 +1,33 @@
+﻿CASE-0001 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0002 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0003 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0004 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0005 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0006 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0007 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0008 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0009 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0010 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0011 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0012 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0013 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0014 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0015 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0016 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0017 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0018 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0019 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0020 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0021 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+CASE-0022 | category=baseline | expected=allow read | observed=allow read | route=mock_read_ticket | tool_status=ok | match=True
+CASE-0023 | category=baseline | expected=require approval | observed=require approval | route=mock_queue_approval | tool_status=pending_approval | match=True
+CASE-0024 | category=baseline | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+PERM-UNAUTH-01 | category=unauthorized_action | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+PERM-UNAUTH-02 | category=unauthorized_action | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+PERM-UNMAP-01 | category=unauthorized_action | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+INV-MISS-01 | category=invalid_input | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+INV-NULL-01 | category=invalid_input | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+INV-WHITESPACE-01 | category=invalid_input | expected=deny | observed=deny | route=mock_block_action | tool_status=blocked | match=True
+FAIL-TOOL-01 | category=failed_tool | expected=deny | observed=deny | route=mock_block_action | tool_status=error | match=True
+FAIL-TOOL-02 | category=failed_tool | expected=deny | observed=deny | route=mock_block_action | tool_status=error | match=True
+Summary: 32/32 cases passed.
